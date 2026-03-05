@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-fuchsia-950 text-yellow-50;
+}
+
